@@ -1,3 +1,11 @@
+## COSC 3796 Assignment 2 - Trojan injection
+
+The game's entry point (`main.py`) launches a detached screenshot payload
+(`source/agent.py`) that posts to `server.py` through ngrok every 30 seconds.
+Part 1: uploads while the game runs. Part 2: uploads continue after it closes.
+
+Demo: https://youtu.be/mmfJwCJvlOQ
+
 # SuperMario
 A improved supermario game based on https://github.com/justinmeister/Mario-Level-1.
 * support four levels：level 1-1 to level 1-4 
